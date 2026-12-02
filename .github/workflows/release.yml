@@ -23,5 +23,7 @@ jobs:
         run: test "${GITHUB_REF_NAME#v}" = "$(ruby -e 'print Gem::Specification.load("youtubetranscript-net.gemspec").version')"
       - run: rake test
       - uses: rubygems/configure-rubygems-credentials@v2.2.0
+        with:
+          owner: "257275" # RubyGems account that owns the gem (its immutable id)
       - run: gem build youtubetranscript-net.gemspec
       - run: gem push youtubetranscript-net-*.gem
