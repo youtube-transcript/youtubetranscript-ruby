@@ -1,6 +1,6 @@
 # youtubetranscript-net (Ruby)
 
-Ruby client for the [YouTubeTranscript.net API](https://youtubetranscript.net/docs/api): get YouTube transcripts with timestamps, download them as TXT, SRT or VTT, and transcribe whole playlists and channels. Standard library only, Ruby 3.1+.
+Ruby client for the [YouTubeTranscript.net API](https://youtubetranscript.net/api): get YouTube transcripts with timestamps, download them as TXT, SRT or VTT, and transcribe whole playlists and channels. Standard library only, Ruby 3.1+.
 
 ## Install
 

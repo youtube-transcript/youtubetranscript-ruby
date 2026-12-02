@@ -11,12 +11,12 @@ Gem::Specification.new do |spec|
   spec.summary = "Ruby client for the YouTubeTranscript.net API."
   spec.description = "Get YouTube transcripts with timestamps, download them as TXT/SRT/VTT, " \
                      "and run bulk batches from Ruby. Standard library only."
-  spec.homepage = "https://youtubetranscript.net/docs/api"
+  spec.homepage = "https://youtubetranscript.net/api"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.1"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["documentation_uri"] = "https://youtubetranscript.net/docs/api"
+  spec.metadata["documentation_uri"] = "https://youtubetranscript.net/api"
   spec.metadata["source_code_uri"] = "https://github.com/youtube-transcript/youtubetranscript-ruby"
   spec.metadata["bug_tracker_uri"] = "https://github.com/youtube-transcript/youtubetranscript-ruby/issues"
   spec.metadata["rubygems_mfa_required"] = "true"

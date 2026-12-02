@@ -50,7 +50,7 @@ class ClientTest < Minitest::Test
     c.transcripts.info("jNQXAC9IVRw")
     get = @server.requests.last
     assert_equal "Bearer ytt_test", get.headers["authorization"]
-    assert_equal "youtubetranscript-net-ruby/0.1.0", get.headers["user-agent"]
+    assert_equal "youtubetranscript-net-ruby/0.1.1", get.headers["user-agent"]
     assert_equal "application/json", get.headers["accept"]
     refute get.headers.key?("content-type")
 
