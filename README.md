@@ -79,7 +79,7 @@ File.binwrite("transcripts.zip", client.batches.export(batch[:id], format: "zip"
 | `batches.retry(batch_id)` | `{batch:, retried:, credits:}` |
 | `batches.delete(batch_id)` | `{removed: true}` |
 
-Batches are available once your account has bought a credit pack.
+Batches are available with a subscription or any credit pack.
 
 ### Account
 
